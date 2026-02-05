@@ -1,0 +1,13 @@
+# golangci-lint config for roadkit
+# Install: https://golangci-lint.run/usage/install/
+linters:
+  enable:
+    - gofmt
+    - govet
+    - errcheck
+    - staticcheck
+issues:
+  exclude-rules:
+    - path: _test\.go
+      linters:
+        - errcheck

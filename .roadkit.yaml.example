@@ -1,0 +1,16 @@
+# Example config for roadkit. Copy to .roadkit.yaml and set repo + token.
+# Auth: set GITHUB_TOKEN or use `gh auth login`.
+
+repo: "owner/repo"
+pull_source: both   # label | project | both
+pull_label: feature
+pull_project: "1"
+roadmap_publish_target: file
+roadmap_file_path: docs/ROADMAP.md
+rate_limit_max_retries: 5
+
+# Optional: list features with optional github_issue_id (for push linking)
+# features:
+#   - title: "My feature"
+#     status: draft
+#     github_issue_id: "123"

@@ -1,0 +1,21 @@
+# Go
+*.exe
+*.test
+*.out
+vendor/
+/build/
+/roadkit
+
+# Universal
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+.vscode/
+.idea/
+*.log
+.env
+.env.*
+
+# Local state (optional; uncomment if state should not be committed)
+# .roadkit.state.yaml
